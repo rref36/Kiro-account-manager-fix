@@ -1,4 +1,4 @@
-# Kiro Account Manager
+# Kiro Account Manager 学习
 
 <p align="center">
   <img src="Kiro-account-manager/resources/icon.png" width="128" height="128" alt="Kiro Logo">
